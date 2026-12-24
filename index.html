@@ -14,8 +14,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
 
-  <!-- Leaflet.js CSS -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <!-- Leaflet.js CSS (jsdelivr principal + respaldo unpkg) -->
+  <link id="leaflet-css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
 
   <style>
     /* =====================================================================
@@ -734,8 +734,4 @@
 
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
             <button class="btn-retro btn-green" id="btnSaveQuest" type="button">💾 Guardar Misión</button>
-            <button class="btn-retro btn-coral" id="btnCancelEdit" type="button" style="display:none;">✖ Cancelar</button>
-          </div>
-        </div>
-      </div>
-    </sec
+            <button class="btn-retro btn-coral" id="btnCancelEdit" type="button" style="display:none;">✖ Cancel
